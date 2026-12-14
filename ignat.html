@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Игнат — личный сайт</title>
+<meta name="claude:search" content="Личный сайт-визитка школьника Игната из трёх страниц: главная, обо мне и занятия. Указаны возраст, рост, класс и увлечения, есть векторные иллюстрации. Яркий современный дизайн, проект по информатике.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f5fb;--card:#fff;--text:#1b1f2a;--muted:#5b6376;--a:#6d5efc;--b:#18c5d8;--soft:#ecebff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f111a;--card:#1a1d2b;--text:#eef0f6;--muted:#9aa2b8;--a:#8b85ff;--b:#35d6e8;--soft:#262a42}}
+:root[data-theme="dark"]{--bg:#0f111a;--card:#1a1d2b;--text:#eef0f6;--muted:#9aa2b8;--a:#8b85ff;--b:#35d6e8;--soft:#262a42}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+header{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:16px}
+.logo{font-weight:800;font-size:1.2rem;margin-right:8px;color:var(--a)}
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+nav a{padding:10px 18px;border-radius:999px;color:var(--text);text-decoration:none;background:var(--card);font-weight:600;transition:.2s}
+nav a:hover{transform:translateY(-2px)}
+nav a.active{background:linear-gradient(135deg,var(--a),var(--b));color:#fff}
+main{max-width:760px;margin:0 auto;padding:8px 16px 40px}
+.page{display:none}.page.active{display:block;animation:in .4s}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.card{background:var(--card);border-radius:24px;padding:24px;margin-bottom:16px}
+h1{font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.1;margin:0 0 10px}
+h2{margin:0 0 12px}
+.muted{color:var(--muted)}
+.hero{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;text-align:center;padding:28px 24px 8px;overflow:hidden}
+.hero p{opacity:.95;font-size:1.1rem}
+.hero svg{width:100%;max-width:340px;height:auto;display:block;margin:12px auto 0}
+.btn{display:inline-block;margin-top:8px;padding:12px 24px;border-radius:14px;background:#fff;color:#4a3fd6;text-decoration:none;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.stat{background:var(--soft);border-radius:18px;padding:18px;text-align:center}
+.stat b{display:block;font-size:2rem;color:var(--a)}
+.about{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.about svg{width:150px;height:auto;flex:none;margin:0 auto}
+.about p{flex:1;min-width:220px;margin:0}
+.hob{display:flex;gap:18px;align-items:center}
+.hob svg{width:90px;height:90px;flex:none}
+.hob h2{margin-bottom:4px}.hob p{margin:0}
+@media(max-width:420px){.hob{flex-direction:column;text-align:center}}
+footer{text-align:center;color:var(--muted);padding:16px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+<span class="logo">Игнат</span>
+<nav>
+<a href="#home" data-p="home">Главная</a>
+<a href="#about" data-p="about">Обо мне</a>
+<a href="#hobbies" data-p="hobbies">Занятия</a>
+</nav>
+</header>
+<main>
+
+<section class="page" id="home">
+<div class="card hero">
+<h1>Привет, я Игнат!</h1>
+<p>Мне 16 лет, учусь в 11А классе.<br>Добро пожаловать на мой сайт.</p>
+<a class="btn" href="#about">Узнать обо мне</a>
+<svg viewBox="0 0 340 170" aria-hidden="true">
+<circle cx="70" cy="60" r="34" fill="#fff" opacity=".18"/>
+<circle cx="285" cy="40" r="22" fill="#fff" opacity=".18"/>
+<rect x="20" y="150" width="300" height="8" rx="4" fill="#fff" opacity=".3"/>
+<rect x="95" y="105" width="150" height="45" rx="8" fill="#fff"/>
+<rect x="105" y="30" width="130" height="80" rx="10" fill="#2b2f4a"/>
+<rect x="113" y="38" width="114" height="64" rx="5" fill="#8ff0ff"/>
+<path d="M125 60l14 10-14 10M148 82h24" stroke="#2b2f4a" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="155" y="112" width="30" height="5" rx="2" fill="#c9c9e8"/>
+</svg>
+</div>
+</section>
+
+<section class="page" id="about">
+<div class="card about">
+<svg viewBox="0 0 150 200" aria-hidden="true">
+<circle cx="75" cy="32" r="22" fill="#ffcfa3"/>
+<path d="M53 28c2-18 42-20 44 0-12-8-30-8-44 0z" fill="#3b2f2f"/>
+<rect x="48" y="58" width="54" height="70" rx="18" fill="#6d5efc"/>
+<rect x="52" y="125" width="20" height="65" rx="8" fill="#2b2f4a"/>
+<rect x="78" y="125" width="20" height="65" rx="8" fill="#2b2f4a"/>
+<rect x="26" y="62" width="18" height="58" rx="9" fill="#ffcfa3"/>
+<rect x="106" y="62" width="18" height="58" rx="9" fill="#ffcfa3"/>
+<path d="M140 8v184M134 8h12M134 192h12" stroke="#18c5d8" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
+<p>Меня зовут Игнат, мне 16 лет. Мой рост — 192 см. Я учусь в 11А классе и готовлюсь к выпускному году.</p>
+</div>
+<div class="card">
+<div class="grid">
+<div class="stat"><b>Игнат</b>имя</div>
+<div class="stat"><b>16</b>лет</div>
+<div class="stat"><b>192 см</b>рост</div>
+<div class="stat"><b>11А</b>класс</div>
+</div>
+</div>
+</section>
+
+<section class="page" id="hobbies">
+<div class="card hob">
+<svg viewBox="0 0 90 90" aria-hidden="true">
+<rect width="90" height="90" rx="22" fill="#ecebff"/>
+<rect x="14" y="30" width="10" height="30" rx="3" fill="#6d5efc"/>
+<rect x="24" y="36" width="8" height="18" rx="2" fill="#8b85ff"/>
+<rect x="32" y="43" width="26" height="4" fill="#2b2f4a"/>
+<rect x="58" y="36" width="8" height="18" rx="2" fill="#8b85ff"/>
+<rect x="66" y="30" width="10" height="30" rx="3" fill="#6d5efc"/>
+</svg>
+<div><h2>Зал</h2><p>Хожу в тренажёрный зал, слежу за формой и развиваю выносливость.</p></div>
+</div>
+<div class="card hob">
+<svg viewBox="0 0 90 90" aria-hidden="true">
+<rect width="90" height="90" rx="22" fill="#d9f7fb"/>
+<rect x="20" y="52" width="50" height="10" rx="3" fill="#18c5d8"/>
+<rect x="23" y="40" width="44" height="10" rx="3" fill="#6d5efc"/>
+<rect x="18" y="28" width="46" height="10" rx="3" fill="#2b2f4a"/>
+</svg>
+<div><h2>Репетиторы</h2><p>Занимаюсь с репетиторами, чтобы лучше подготовиться к экзаменам.</p></div>
+</div>
+<div class="card hob">
+<svg viewBox="0 0 90 90" aria-hidden="true">
+<rect width="90" height="90" rx="22" fill="#ffe8e8"/>
+<rect x="14" y="30" width="62" height="32" rx="16" fill="#2b2f4a"/>
+<path d="M30 40v12M24 46h12" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="56" cy="42" r="4" fill="#ff6b6b"/>
+<circle cx="65" cy="50" r="4" fill="#18c5d8"/>
+</svg>
+<div><h2>Компьютерные игры</h2><p>Иногда играю в компьютер, чтобы отдохнуть и расслабиться.</p></div>
+</div>
+</section>
+
+</main>
+<footer>© 2026 Игнат, 11А · Проект по информатике</footer>
+<script>
+(function(){
+var names=["home","about","hobbies"];
+function show(){
+var h=(location.hash||"").replace("#","");
+if(names.indexOf(h)<0)h="home";
+names.forEach(function(n){document.getElementById(n).classList.toggle("active",n===h)});
+document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("active",a.dataset.p===h)});
+window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",show);
+show();
+})();
+</script>
+</body>
+</html>
